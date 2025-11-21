@@ -1,0 +1,143 @@
+# ============================================
+# Environment Variables & Secrets
+# ============================================
+# Critical: Contains OPENAI_API_KEY and other sensitive credentials
+.env
+.env.*
+
+# ============================================
+# Python
+# ============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm / IntelliJ IDEA
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyTest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ruff
+.ruff_cache/
+
+# ============================================
+# Jupyter Notebooks
+# ============================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ============================================
+# Data Files (Large Binary & Generated)
+# ============================================
+# FAISS vector indexes (large binary files)
+*.bin
+**/faiss_index.bin
+**/faiss_index_*.bin
+
+# Large PDF documents (raw source data)
+*.pdf
+**/raw data/*.pdf
+
+# Generated chunk data (can be regenerated)
+# Note: You may want to track some JSONL files for reference
+# Uncomment the lines below if you want to ignore all JSONL/CSV data
+# *.jsonl
+# *.csv
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/
+*.log.*
+
+# ============================================
+# OS Files
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+# ============================================
+# Project-Specific
+# ============================================
+# Generated FAISS metadata (can be regenerated from source)
+# Uncomment if you want to ignore these too:
+# **/faiss_meta.jsonl
+
+# Backup files
+*.bak
+*.backup

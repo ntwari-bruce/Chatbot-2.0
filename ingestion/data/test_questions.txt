@@ -1,0 +1,175 @@
+
+# Student Conduct
+What happens if a student engages in behavior that interferes with the safety and well-being of University members?
+What are the disciplinary sanctions for abduction or kidnapping?
+What is the policy on notation of disciplinary action on academic transcripts?
+What is the mandatory alcohol/substance abuse program?
+What are the rules and regulations for student conduct?
+
+# Campus Living & Housing
+What is the mission of Campus Living and Housing?
+What are the check-in procedures for residence halls?
+How do I request a room change?
+What are the visitation hours for on-campus students?
+Can I have guests in my room?
+What are the requirements for signing in guests?
+What is the policy on abandoned possessions?
+What are the cleanliness standards for rooms?
+What electrical appliances are allowed in residence halls?
+What is the policy on cable television and wireless internet in housing?
+What are the check-out procedures?
+How do I cancel my room assignment?
+What is the residence hall room contract?
+What are the hall standards?
+What is the policy on laundry facilities?
+
+# Parking
+When are parking regulations in effect?
+Where can I purchase a parking permit?
+How much do parking permits cost?
+Where should I display my parking permit?
+What are the parking policies for faculty, staff, and students?
+Can I park in service drives or loading zones?
+What happens if I park in a no-parking zone?
+Do I need to register my vehicle?
+What are the parking permit fees?
+
+# Student Organizations
+How do I register a student organization?
+What is the registration process for organizations?
+What forms are required for organization registration?
+What are the membership requirements for organizations?
+What is the minimum grade point average required for organizations?
+How do I create a new student organization?
+What are the categories of organizations?
+What are the requirements for organization advisors?
+What is the policy on fundraising for student organizations?
+What are the guidelines for organization activities?
+What is the organization code of conduct?
+What are the minimum performance standards for organizations?
+What is the policy on changes in organization?
+What are the requirements for organization officers and representatives?
+What is the policy on organization fundraising and funds management?
+What are the procedures for facilities reservation?
+What is the policy on publicity and promotion for organizations?
+What are the guidelines for social events and NPHC music organizations?
+What is the policy on organization/member wireless device/website maintenance responsibility?
+
+# FERPA & Privacy
+What is FERPA?
+What are my rights under the Family Education Rights and Privacy Act?
+How long does the University have to respond to a request to inspect educational records?
+Where can I obtain a copy of the University's student records policy?
+Who can access my educational records?
+What information is protected under FERPA?
+
+# Title IX & Sexual Misconduct
+Who is the Title IX Coordinator?
+What is the policy on sexual harassment?
+What is the policy on sexual assault?
+What are the procedures for power-based violence and sexual misconduct?
+How do I file a complaint related to Title IX?
+What is the statement concerning sexual harassment?
+What is the statement concerning sexual assault?
+What is the non-discrimination statement?
+
+# Bursar's Office & Financial
+Where is the Bursar's Office located?
+What is the payment policy for fees?
+What is the refund policy?
+What is the collection policy for delinquent accounts?
+What happens if I have a delinquent account?
+Can I be denied registration due to unpaid fees?
+What is the return of Title IV funds policy?
+What are book vouchers?
+How do I pay my fines?
+
+# Counseling & Wellness
+Where is the Student Counseling and Wellness Resource Center located?
+What is the mission of the Student Counseling and Wellness Resource Center?
+What services does the counseling center provide?
+How do I contact the counseling center?
+What types of counseling services are available?
+What is the policy on mental health services?
+
+# Alcohol & Substance Abuse
+Is alcohol allowed on campus?
+Can I have empty alcohol bottles in my residence hall?
+What is the policy on alcohol in residence halls?
+What is the zero tolerance policy for dangerous/illegal drugs?
+What happens if I violate the alcohol policy?
+What is the policy on substance abuse?
+
+# Hazing Policy
+What is the anti-hazing policy for all student organizations?
+What constitutes hazing?
+What are the consequences for hazing?
+Does the anti-hazing policy apply to all student organizations?
+
+# Intellectual Property
+What is the University's intellectual property policy?
+What is the purpose of the intellectual property policy?
+What is considered intellectual property at the University?
+Who owns intellectual property created by employees?
+What is a "work made for hire"?
+What is the policy on copyright?
+Can I use the University logo or seal?
+What are the guidelines for using University trademarks and copyrights?
+
+# General Information
+What is the University mission?
+What is the Student Affairs mission?
+Where is the Office of the President located?
+Where is the Office of Student Engagement and Leadership located?
+What are the office hours for student services?
+What is the policy on bomb threats?
+What are the procedures for medical emergencies?
+What is the policy on severe weather and tornadoes?
+What are the recreation and intramural sports activities?
+What is the policy on club sports?
+What are the procedures for filing general complaints?
+What is the general complaint protocol?
+What are the procedures for investigating alleged misconduct?
+What are the appeal procedures?
+What is the policy on theft and vandalism?
+What is the policy on personal property and theft?
+What is the policy on security in residence halls?
+What are the procedures for large event/conference planning?
+What is the GSU catering service?
+What is the GSU contract procedure?
+What are the guidelines for sales and solicitation?
+What is the policy on gambling?
+What are the procedures for activity entry?
+What intramural activities are available?
+What is the policy on insurance and liability for student organizations?
+
+# Complex/Multi-Part Questions
+How do I register a new student organization and what are the requirements?
+What are the check-in procedures for housing and what documents do I need?
+What are the parking policies and how do I get a permit?
+What are my rights under FERPA and how do I access my records?
+What is the process for filing a Title IX complaint?
+What are the alcohol and substance abuse policies on campus?
+What services does the counseling center provide and how do I access them?
+What are the housing policies regarding visitation and room changes?
+What are the fundraising guidelines for student organizations?
+What are the consequences of violating student conduct rules?
+
+# Edge Cases & Specific Scenarios
+Can I park in a loading zone if there's no sign saying no parking?
+What happens if I need to change rooms mid-semester?
+How long do I have to request access to my educational records?
+What should I do if I witness hazing in a student organization?
+Can I use empty beer bottles as decoration in my dorm room?
+What is the procedure if I have a medical emergency on campus?
+What happens if my organization doesn't meet minimum performance standards?
+Can I have opposite-gender visitors in my room?
+What are the specific hours for visitation?
+What is the policy on noise in residence halls?
+
+# Negative Testing (Should Return Not Found)
+What is the policy on pets in residence halls?
+How do I apply for financial aid?
+What are the dining hall hours?
+What is the library's late fee policy?
+How do I change my major?
